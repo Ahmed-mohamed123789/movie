@@ -165,7 +165,7 @@ const { loading, showLoading, hideLoading } = useLoading();
 {recommendations.length > 0 && (
   <div className="mt-5">
     <h2 className="text-2xl font-bold mb-6 ml-10">Recommendations:</h2>
-    <div className="grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 gap-6 w-[96%] md:w-[95%] mx-auto">
+    <div className="grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 gap-6 w-[90%] md:w-[96%] mx-auto">
       {recommendations.map((movie) => {
         const isInWatchlist = watchlist.some((m) => m.id === movie.id);
         return (
