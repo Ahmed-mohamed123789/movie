@@ -74,7 +74,7 @@ export default function WatchList() {
                       onClick={() => removeFromWatchlist(movie.id)}
                       className="bg-yellow-400 p-2 rounded-xl mt-3 cursor-pointer"
                     >
-                      امسحنى ياعرص وقوم ذاكر
+                      Remove
                     </button>
                   </div>
                 </div>
